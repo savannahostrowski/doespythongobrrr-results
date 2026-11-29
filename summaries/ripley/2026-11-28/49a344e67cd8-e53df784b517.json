@@ -1,0 +1,625 @@
+{
+  "benchmarks": {
+    "2to3": {
+      "mean": 0.3636341481624792,
+      "samples": 60,
+      "stdev": 0.0030640440798690893
+    },
+    "ascii85_large": {
+      "mean": 0.01973007760971086,
+      "samples": 60,
+      "stdev": 1.7093950471968933e-05
+    },
+    "ascii85_small": {
+      "mean": 0.0009982032742603527,
+      "samples": 60,
+      "stdev": 8.638122903704628e-06
+    },
+    "async_generators": {
+      "mean": 0.3215906603843905,
+      "samples": 60,
+      "stdev": 0.003695050496194034
+    },
+    "async_tree_cpu_io_mixed": {
+      "mean": 0.7080595815321431,
+      "samples": 60,
+      "stdev": 0.014612650265405664
+    },
+    "async_tree_cpu_io_mixed_tg": {
+      "mean": 0.7228675420978107,
+      "samples": 60,
+      "stdev": 0.012147821170939564
+    },
+    "async_tree_io": {
+      "mean": 0.8962703007350986,
+      "samples": 60,
+      "stdev": 0.016017493379403596
+    },
+    "async_tree_io_tg": {
+      "mean": 0.9356901839802352,
+      "samples": 60,
+      "stdev": 0.039385929751375205
+    },
+    "async_tree_memoization": {
+      "mean": 0.45914776273226987,
+      "samples": 60,
+      "stdev": 0.015840394654451636
+    },
+    "async_tree_memoization_tg": {
+      "mean": 0.4693233624449931,
+      "samples": 60,
+      "stdev": 0.010261356182216852
+    },
+    "async_tree_none": {
+      "mean": 0.38108994628613196,
+      "samples": 60,
+      "stdev": 0.01195152147559744
+    },
+    "async_tree_none_tg": {
+      "mean": 0.3848766545338246,
+      "samples": 60,
+      "stdev": 0.01662167100272724
+    },
+    "asyncio_tcp": {
+      "mean": 0.5619720248815914,
+      "samples": 60,
+      "stdev": 0.014180408603273867
+    },
+    "asyncio_tcp_ssl": {
+      "mean": 2.0462970606439437,
+      "samples": 60,
+      "stdev": 0.011025423742867408
+    },
+    "asyncio_websockets": {
+      "mean": 0.7758140722522512,
+      "samples": 60,
+      "stdev": 0.0020764023376026544
+    },
+    "base16_large": {
+      "mean": 0.012903884642097789,
+      "samples": 60,
+      "stdev": 3.694669506372613e-05
+    },
+    "base16_small": {
+      "mean": 0.000595658442474208,
+      "samples": 60,
+      "stdev": 5.959410874946141e-06
+    },
+    "base32_large": {
+      "mean": 0.004475373594444439,
+      "samples": 60,
+      "stdev": 2.6838063051235236e-06
+    },
+    "base32_small": {
+      "mean": 0.0004137362842660271,
+      "samples": 60,
+      "stdev": 1.5763068512131103e-06
+    },
+    "base64_large": {
+      "mean": 0.0035159721236899108,
+      "samples": 60,
+      "stdev": 1.531193211536107e-06
+    },
+    "base64_small": {
+      "mean": 0.00045675775736526704,
+      "samples": 60,
+      "stdev": 1.0402575892431319e-05
+    },
+    "base85_large": {
+      "mean": 0.00665652093909254,
+      "samples": 60,
+      "stdev": 6.799132686989834e-06
+    },
+    "base85_small": {
+      "mean": 0.000357043294260014,
+      "samples": 60,
+      "stdev": 3.0199375365074637e-06
+    },
+    "bench_mp_pool": {
+      "mean": 0.23651502771147837,
+      "samples": 60,
+      "stdev": 0.066847802757225
+    },
+    "bench_thread_pool": {
+      "mean": 0.0018428567764203763,
+      "samples": 60,
+      "stdev": 2.2734843480887444e-05
+    },
+    "bpe_tokeniser": {
+      "mean": 5.91347485089985,
+      "samples": 60,
+      "stdev": 0.028794564867209882
+    },
+    "chameleon": {
+      "mean": 0.013025711128041925,
+      "samples": 60,
+      "stdev": 0.00014756018848732807
+    },
+    "chaos": {
+      "mean": 0.07788309758567873,
+      "samples": 60,
+      "stdev": 0.0005229685733543892
+    },
+    "comprehensions": {
+      "mean": 2.262329074748474e-05,
+      "samples": 60,
+      "stdev": 1.8102445191026458e-07
+    },
+    "connected_components": {
+      "mean": 0.4649013385836345,
+      "samples": 60,
+      "stdev": 0.0034954610609009753
+    },
+    "coroutines": {
+      "mean": 0.0335661829924599,
+      "samples": 60,
+      "stdev": 0.00014761063214119153
+    },
+    "coverage": {
+      "mean": 0.12102027049598595,
+      "samples": 60,
+      "stdev": 0.003904944044129451
+    },
+    "create_gc_cycles": {
+      "mean": 0.0021120400361420858,
+      "samples": 60,
+      "stdev": 2.4522867998937666e-05
+    },
+    "crypto_pyaes": {
+      "mean": 0.09519359669454085,
+      "samples": 60,
+      "stdev": 0.0004022272379668751
+    },
+    "deepcopy": {
+      "mean": 0.00032560299774407516,
+      "samples": 60,
+      "stdev": 2.5744932421012835e-06
+    },
+    "deepcopy_memo": {
+      "mean": 3.874801629232631e-05,
+      "samples": 60,
+      "stdev": 1.221722835489245e-07
+    },
+    "deepcopy_reduce": {
+      "mean": 3.6029830493333747e-06,
+      "samples": 60,
+      "stdev": 3.46145464551581e-08
+    },
+    "deltablue": {
+      "mean": 0.0046675265202793526,
+      "samples": 60,
+      "stdev": 3.0140488300987856e-05
+    },
+    "django_template": {
+      "mean": 0.049861752327221134,
+      "samples": 60,
+      "stdev": 0.0006850972690974803
+    },
+    "docutils": {
+      "mean": 3.2465231018994625,
+      "samples": 60,
+      "stdev": 0.04794655441212781
+    },
+    "dulwich_log": {
+      "mean": 0.0920178323382667,
+      "samples": 60,
+      "stdev": 0.000986988550723465
+    },
+    "fannkuch": {
+      "mean": 0.5351113297860138,
+      "samples": 60,
+      "stdev": 0.00224499549223514
+    },
+    "fastapi_http": {
+      "mean": 0.4521250538916017,
+      "samples": 60,
+      "stdev": 0.00373911568103631
+    },
+    "float": {
+      "mean": 0.10124110748292878,
+      "samples": 60,
+      "stdev": 0.0011438732529831315
+    },
+    "gc_traversal": {
+      "mean": 0.005477417498210949,
+      "samples": 60,
+      "stdev": 3.4583378682197644e-05
+    },
+    "generators": {
+      "mean": 0.041107581361817816,
+      "samples": 60,
+      "stdev": 0.00036217520545233115
+    },
+    "go": {
+      "mean": 0.1480669735154758,
+      "samples": 60,
+      "stdev": 0.0008849189472403291
+    },
+    "hexiom": {
+      "mean": 0.008028452899695063,
+      "samples": 60,
+      "stdev": 2.785764291133571e-05
+    },
+    "html5lib": {
+      "mean": 0.08512191837653518,
+      "samples": 60,
+      "stdev": 0.0005008841273829969
+    },
+    "json": {
+      "mean": 0.007156404313961199,
+      "samples": 60,
+      "stdev": 0.0002614314345648838
+    },
+    "json_dumps": {
+      "mean": 0.01199635538723669,
+      "samples": 60,
+      "stdev": 0.00016091350861179105
+    },
+    "json_loads": {
+      "mean": 3.883083977219333e-05,
+      "samples": 60,
+      "stdev": 2.1317589858899066e-07
+    },
+    "k_core": {
+      "mean": 2.4144091214751824,
+      "samples": 60,
+      "stdev": 0.09503674393602843
+    },
+    "logging_format": {
+      "mean": 9.43790107252577e-06,
+      "samples": 60,
+      "stdev": 1.518627907512601e-07
+    },
+    "logging_silent": {
+      "mean": 1.392349112331696e-07,
+      "samples": 60,
+      "stdev": 6.920364503307006e-10
+    },
+    "logging_simple": {
+      "mean": 8.636192387522593e-06,
+      "samples": 60,
+      "stdev": 1.0841483858091788e-07
+    },
+    "mako": {
+      "mean": 0.01637033541240574,
+      "samples": 60,
+      "stdev": 0.00011423810326276046
+    },
+    "many_optionals": {
+      "mean": 0.001264503489589212,
+      "samples": 60,
+      "stdev": 9.838169717175494e-06
+    },
+    "mdp": {
+      "mean": 1.6254258044064045,
+      "samples": 60,
+      "stdev": 0.012474936377174742
+    },
+    "meteor_contest": {
+      "mean": 0.1436145111413983,
+      "samples": 60,
+      "stdev": 0.0010388872774447452
+    },
+    "nbody": {
+      "mean": 0.12984522806558138,
+      "samples": 60,
+      "stdev": 0.0021179521197500616
+    },
+    "nqueens": {
+      "mean": 0.10917338440582777,
+      "samples": 60,
+      "stdev": 0.0008138350996037383
+    },
+    "pathlib": {
+      "mean": 0.02508365806133952,
+      "samples": 60,
+      "stdev": 0.00033692373074666596
+    },
+    "pickle": {
+      "mean": 1.7932684830839207e-05,
+      "samples": 60,
+      "stdev": 1.2047348680592002e-07
+    },
+    "pickle_dict": {
+      "mean": 4.993526434494318e-05,
+      "samples": 60,
+      "stdev": 1.294075349806762e-07
+    },
+    "pickle_list": {
+      "mean": 7.647141292939827e-06,
+      "samples": 60,
+      "stdev": 5.971853854449464e-08
+    },
+    "pickle_pure_python": {
+      "mean": 0.0004584758802957367,
+      "samples": 60,
+      "stdev": 8.380925004000121e-06
+    },
+    "pidigits": {
+      "mean": 0.2681467323253552,
+      "samples": 60,
+      "stdev": 0.0006921377358749584
+    },
+    "pprint_pformat": {
+      "mean": 2.086465026962105,
+      "samples": 60,
+      "stdev": 0.014862690074804575
+    },
+    "pprint_safe_repr": {
+      "mean": 1.0254184066085146,
+      "samples": 60,
+      "stdev": 0.006128150149312617
+    },
+    "pycparser": {
+      "mean": 1.5471991286496631,
+      "samples": 60,
+      "stdev": 0.013781662164892818
+    },
+    "pyflate": {
+      "mean": 0.5485178678102481,
+      "samples": 60,
+      "stdev": 0.004936818323103698
+    },
+    "pylint": {
+      "mean": 0.15002524838394796,
+      "samples": 60,
+      "stdev": 0.0007058180804402272
+    },
+    "python_startup": {
+      "mean": 0.01565691961819539,
+      "samples": 200,
+      "stdev": 6.087788352057768e-05
+    },
+    "python_startup_no_site": {
+      "mean": 0.010416042654687771,
+      "samples": 200,
+      "stdev": 2.909949457539083e-05
+    },
+    "raytrace": {
+      "mean": 0.3626626801638243,
+      "samples": 60,
+      "stdev": 0.0015143490384320567
+    },
+    "regex_compile": {
+      "mean": 0.20979898867274946,
+      "samples": 60,
+      "stdev": 0.0009572173966022525
+    },
+    "regex_dna": {
+      "mean": 0.25775804693888255,
+      "samples": 60,
+      "stdev": 0.0007805703254900209
+    },
+    "regex_effbot": {
+      "mean": 0.0038527454336872323,
+      "samples": 60,
+      "stdev": 4.93384581451534e-06
+    },
+    "regex_v8": {
+      "mean": 0.030522944199037737,
+      "samples": 60,
+      "stdev": 0.0005965058920097584
+    },
+    "richards": {
+      "mean": 0.06255930483069581,
+      "samples": 60,
+      "stdev": 0.0004511492612258514
+    },
+    "richards_super": {
+      "mean": 0.07166404235564793,
+      "samples": 60,
+      "stdev": 0.0003745743528670322
+    },
+    "scimark_fft": {
+      "mean": 0.44779605101405956,
+      "samples": 60,
+      "stdev": 0.002442103656682581
+    },
+    "scimark_lu": {
+      "mean": 0.15279407354925448,
+      "samples": 60,
+      "stdev": 0.0051546543830400604
+    },
+    "scimark_monte_carlo": {
+      "mean": 0.08916409646238511,
+      "samples": 60,
+      "stdev": 0.0007248763754022673
+    },
+    "scimark_sor": {
+      "mean": 0.1543246959374907,
+      "samples": 60,
+      "stdev": 0.0010688986362076592
+    },
+    "scimark_sparse_mat_mult": {
+      "mean": 0.006475002411510407,
+      "samples": 60,
+      "stdev": 1.0903682695375723e-05
+    },
+    "shortest_path": {
+      "mean": 0.5200345575499038,
+      "samples": 60,
+      "stdev": 0.004297206166697563
+    },
+    "spectral_norm": {
+      "mean": 0.13336055483280992,
+      "samples": 60,
+      "stdev": 0.00020217069096403035
+    },
+    "sphinx": {
+      "mean": 1.3371804644470102,
+      "samples": 60,
+      "stdev": 0.04843878950844692
+    },
+    "sqlalchemy_declarative": {
+      "mean": 0.18301000663389763,
+      "samples": 60,
+      "stdev": 0.0013347096138647038
+    },
+    "sqlalchemy_imperative": {
+      "mean": 0.02815331353243285,
+      "samples": 60,
+      "stdev": 0.0006065761318938972
+    },
+    "sqlglot_v2_normalize": {
+      "mean": 0.13346005722802753,
+      "samples": 60,
+      "stdev": 0.0024472547612699267
+    },
+    "sqlglot_v2_optimize": {
+      "mean": 0.06760841582048063,
+      "samples": 60,
+      "stdev": 0.001586468433252391
+    },
+    "sqlglot_v2_parse": {
+      "mean": 0.0016303750745767806,
+      "samples": 60,
+      "stdev": 1.177791418002375e-05
+    },
+    "sqlglot_v2_transpile": {
+      "mean": 0.00205340173846101,
+      "samples": 60,
+      "stdev": 4.352944825753832e-05
+    },
+    "sqlite_synth": {
+      "mean": 3.0937846197787165e-06,
+      "samples": 60,
+      "stdev": 5.0920808344594346e-08
+    },
+    "subparsers": {
+      "mean": 0.012395541114043833,
+      "samples": 60,
+      "stdev": 0.00019783386318276297
+    },
+    "sympy_expand": {
+      "mean": 0.6729476016984942,
+      "samples": 60,
+      "stdev": 0.011361974653705495
+    },
+    "sympy_integrate": {
+      "mean": 0.027182806763448752,
+      "samples": 60,
+      "stdev": 0.00015771206387822412
+    },
+    "sympy_str": {
+      "mean": 0.3970279534347355,
+      "samples": 60,
+      "stdev": 0.0037376464661286724
+    },
+    "sympy_sum": {
+      "mean": 0.22388806839395936,
+      "samples": 60,
+      "stdev": 0.0019410874412166296
+    },
+    "telco": {
+      "mean": 0.22178965860512107,
+      "samples": 60,
+      "stdev": 0.002128917357418288
+    },
+    "thrift": {
+      "mean": 0.001149383865777054,
+      "samples": 60,
+      "stdev": 1.4423300889930971e-05
+    },
+    "tomli_loads": {
+      "mean": 2.5360642558817443,
+      "samples": 60,
+      "stdev": 0.029706989686996157
+    },
+    "tornado_http": {
+      "mean": 0.19070160185995821,
+      "samples": 60,
+      "stdev": 0.0032195007137141166
+    },
+    "typing_runtime_protocols": {
+      "mean": 0.0001509681676945244,
+      "samples": 60,
+      "stdev": 2.0679219606103293e-06
+    },
+    "unpack_sequence": {
+      "mean": 6.078500366631563e-08,
+      "samples": 60,
+      "stdev": 1.1782297591699633e-10
+    },
+    "unpickle": {
+      "mean": 2.0642945586738884e-05,
+      "samples": 60,
+      "stdev": 1.8627806088490075e-07
+    },
+    "unpickle_list": {
+      "mean": 6.884422943661169e-06,
+      "samples": 60,
+      "stdev": 7.745546565546788e-08
+    },
+    "unpickle_pure_python": {
+      "mean": 0.00030180792270887954,
+      "samples": 60,
+      "stdev": 1.7934246136866668e-06
+    },
+    "urlsafe_base64_small": {
+      "mean": 0.0004939422185240498,
+      "samples": 60,
+      "stdev": 3.666811995398577e-06
+    },
+    "xdsl_constant_fold": {
+      "mean": 0.06063803308449375,
+      "samples": 60,
+      "stdev": 0.0004575970409613308
+    },
+    "xml_etree_generate": {
+      "mean": 0.12037501801581432,
+      "samples": 60,
+      "stdev": 0.0010061054779545956
+    },
+    "xml_etree_iterparse": {
+      "mean": 0.12907414165868733,
+      "samples": 60,
+      "stdev": 0.0024478121417252714
+    },
+    "xml_etree_parse": {
+      "mean": 0.20130820592942958,
+      "samples": 60,
+      "stdev": 0.0025893284791284324
+    },
+    "xml_etree_process": {
+      "mean": 0.08430771213412906,
+      "samples": 60,
+      "stdev": 0.0010812851783301852
+    }
+  },
+  "commit": "49a344e67cd81fdf5bd16669c9ea65c47003a969",
+  "commit_date": "2026-11-27T20:15:53-08:00",
+  "configuration": {
+    "benchmark_hash": "ac5fd1",
+    "build_options": [
+      "--enable-optimizations",
+      "--enable-option-checking=fatal",
+      "--with-lto=full"
+    ],
+    "cflags": [
+      "-fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall"
+    ],
+    "compiler": [
+      "GCC 13.3.0"
+    ],
+    "cpu_config": "0-5=driver:intel_pstate, intel_pstate:no turbo, governor:performance; idle:intel_idle",
+    "cpu_model": "Intel(R) Core(TM) i5-8400 CPU @ 2.80GHz",
+    "flags": [],
+    "machine": "ripley",
+    "performance_version": "1.14.0",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "python_series": "3.16"
+  },
+  "date": "2026-11-28",
+  "flags": [],
+  "id": "e53df784b517c6ee2df5b28aed52fe8f58167627564c58014b1805fee37d6dc4",
+  "machine": "ripley",
+  "measured_at": "2026-11-28 17:51:20.322479",
+  "python_version": "3.16.0a2+dev",
+  "raw_path": "raw/ripley/2026-11-28/49a344e67cd8-e53df784b517.json.gz",
+  "source_blob": "b0a6a56f7fe2ec0f0591624133ae591cfc3ffa23",
+  "source_commit": "9806f1fd798137b0327a9c875d14854c754e0291",
+  "source_path": "results/bm-20261127-3.16.0a2+dev-49a344e/bm-20261127-ripley-x86_64-python-49a344e67cd81fdf5bd1-3.16.0a2+dev-49a344e.json",
+  "source_repo": "savannahostrowski/pyperf_bench",
+  "source_run_url": "https://github.com/savannahostrowski/pyperf_bench/actions/runs/46170401592",
+  "summary_path": "summaries/ripley/2026-11-28/49a344e67cd8-e53df784b517.json"
+}
