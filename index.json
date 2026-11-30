@@ -62815,8 +62815,127 @@
       "source_repo": "savannahostrowski/pyperf_bench",
       "source_run_url": "https://github.com/savannahostrowski/pyperf_bench/actions/runs/46170401592",
       "summary_path": "summaries/blueberry/2026-11-28/49a344e67cd8-0ea43b0c435e.json"
+    },
+    {
+      "commit": "31ed3efd552afc14b4f3303155092070a13f97b2",
+      "commit_date": "2026-11-29T03:27:39Z",
+      "configuration": {
+        "benchmark_hash": "ac5fd1",
+        "build_options": [
+          "--enable-optimizations",
+          "--enable-option-checking=fatal",
+          "--with-lto=full",
+          "--with-tail-call-interp"
+        ],
+        "cflags": [
+          "-fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fno-strict-overflow -Wsign-compare -Wunreachable-code -DNDEBUG -g -O3 -Wall"
+        ],
+        "compiler": [
+          "Clang 21.0.0 (clang-2100.1.1.101)"
+        ],
+        "cpu_config": "unknown",
+        "cpu_model": "unknown",
+        "flags": [
+          "TAILCALL"
+        ],
+        "machine": "jones",
+        "performance_version": "1.14.0",
+        "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "python_series": "3.16"
+      },
+      "date": "2026-11-29",
+      "flags": [
+        "TAILCALL"
+      ],
+      "id": "042c96d3ed8201c95302f9f2bf7c819e526f6f9ea82783d6f3be74d0543f7901",
+      "machine": "jones",
+      "measured_at": "2026-11-29 09:41:57.064779",
+      "python_version": "3.16.0a2+dev",
+      "raw_path": "raw/jones/2026-11-29/31ed3efd552a-tailcall-042c96d3ed82.json.gz",
+      "source_blob": "235d6d7075adfd1d17dd5094ae893c8587b6b1e3",
+      "source_commit": "0792353946bbb6a68ff39cfaa6d562c600beaf5f",
+      "source_path": "results/bm-20261129-3.16.0a2+dev-31ed3ef-TAILCALL/bm-20261129-jones-arm64-python-31ed3efd552afc14b4f3-3.16.0a2+dev-31ed3ef.json",
+      "source_repo": "savannahostrowski/pyperf_bench",
+      "source_run_url": "https://github.com/savannahostrowski/pyperf_bench/actions/runs/46289980210",
+      "summary_path": "summaries/jones/2026-11-29/31ed3efd552a-tailcall-042c96d3ed82.json"
+    },
+    {
+      "commit": "31ed3efd552afc14b4f3303155092070a13f97b2",
+      "commit_date": "2026-11-29T03:27:39+00:00",
+      "configuration": {
+        "benchmark_hash": "ac5fd1",
+        "build_options": [
+          "--enable-optimizations",
+          "--enable-option-checking=fatal",
+          "--with-lto=full"
+        ],
+        "cflags": [
+          "-fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall"
+        ],
+        "compiler": [
+          "GCC 12.2.0"
+        ],
+        "cpu_config": "0-3=driver:cpufreq-dt, governor:performance; idle:none",
+        "cpu_model": "unknown",
+        "flags": [],
+        "machine": "blueberry",
+        "performance_version": "1.14.0",
+        "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+        "python_series": "3.16"
+      },
+      "date": "2026-11-29",
+      "flags": [],
+      "id": "ec635c45f4e84bfc7565887ebd53a46c0d8ba1f79259aa6a7393d16ed2a21cfa",
+      "machine": "blueberry",
+      "measured_at": "2026-11-29 18:28:19.726470",
+      "python_version": "3.16.0a2+dev",
+      "raw_path": "raw/blueberry/2026-11-29/31ed3efd552a-ec635c45f4e8.json.gz",
+      "source_blob": "da478a485d701776d7a00e75ac93f4c9596834d4",
+      "source_commit": "0792353946bbb6a68ff39cfaa6d562c600beaf5f",
+      "source_path": "results/bm-20261129-3.16.0a2+dev-31ed3ef/bm-20261129-blueberry-aarch64-python-31ed3efd552afc14b4f3-3.16.0a2+dev-31ed3ef.json",
+      "source_repo": "savannahostrowski/pyperf_bench",
+      "source_run_url": "https://github.com/savannahostrowski/pyperf_bench/actions/runs/46289980210",
+      "summary_path": "summaries/blueberry/2026-11-29/31ed3efd552a-ec635c45f4e8.json"
+    },
+    {
+      "commit": "31ed3efd552afc14b4f3303155092070a13f97b2",
+      "commit_date": "2026-11-29T03:27:39+00:00",
+      "configuration": {
+        "benchmark_hash": "ac5fd1",
+        "build_options": [
+          "--enable-optimizations",
+          "--enable-option-checking=fatal",
+          "--with-lto=full"
+        ],
+        "cflags": [
+          "-fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall"
+        ],
+        "compiler": [
+          "GCC 13.3.0"
+        ],
+        "cpu_config": "0-5=driver:intel_pstate, intel_pstate:no turbo, governor:performance; idle:intel_idle",
+        "cpu_model": "Intel(R) Core(TM) i5-8400 CPU @ 2.80GHz",
+        "flags": [],
+        "machine": "ripley",
+        "performance_version": "1.14.0",
+        "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+        "python_series": "3.16"
+      },
+      "date": "2026-11-29",
+      "flags": [],
+      "id": "4c10ae0b773595ba6f8de2f4c0d255ba2fe0afd14ed52cc8f9493a94b15db577",
+      "machine": "ripley",
+      "measured_at": "2026-11-29 19:30:47.023059",
+      "python_version": "3.16.0a2+dev",
+      "raw_path": "raw/ripley/2026-11-29/31ed3efd552a-4c10ae0b7735.json.gz",
+      "source_blob": "b95ae73af9608bb85a3a95ef06336bde5125dae3",
+      "source_commit": "0792353946bbb6a68ff39cfaa6d562c600beaf5f",
+      "source_path": "results/bm-20261129-3.16.0a2+dev-31ed3ef/bm-20261129-ripley-x86_64-python-31ed3efd552afc14b4f3-3.16.0a2+dev-31ed3ef.json",
+      "source_repo": "savannahostrowski/pyperf_bench",
+      "source_run_url": "https://github.com/savannahostrowski/pyperf_bench/actions/runs/46289980210",
+      "summary_path": "summaries/ripley/2026-11-29/31ed3efd552a-4c10ae0b7735.json"
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-11-29T00:49:50.168974+00:00"
+  "updated_at": "2026-11-30T00:49:03.345131+00:00"
 }
